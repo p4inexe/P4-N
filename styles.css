@@ -1,0 +1,131 @@
+body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ padding: 0;
+ background-color: #f4f4f4;
+}
+
+header {
+ background-color: #333;
+ color: #fff;
+ padding: 10px 20px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+header .logo {
+ font-size: 24px;
+ font-weight: bold;
+}
+
+header nav ul {
+ list-style: none;
+ margin: 0;
+ padding: 0;
+ display: flex;
+}
+
+header nav ul li {
+ margin-left: 20px;
+}
+
+header nav ul li a {
+ color: #fff;
+ text-decoration: none;
+}
+
+section {
+ padding: 40px 20px;
+ text-align: center;
+}
+
+#home {
+ background-color: #444;
+ color: #fff;
+ padding: 80px 20px;
+}
+
+#home .cta-button {
+ display: inline-block;
+ padding: 10px 20px;
+ background-color: #ff6600;
+ color: #fff;
+ text-decoration: none;
+ border-radius: 5px;
+ font-size: 18px;
+}
+
+#features, #testimonials, #contact, #dashboard, #bitcoin-address {
+ background-color: #fff;
+ margin: 20px 0;
+ padding: 20px;
+ border-radius: 5px;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.feature, .testimonial {
+ margin-bottom: 20px;
+}
+
+.feature img, .testimonial img {
+ width: 50px;
+ height: 50px;
+ margin-bottom: 10px;
+}
+
+form {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+
+form label {
+ margin-bottom: 5px;
+}
+
+form input, form textarea {
+ width: 100%;
+ max-width: 400px;
+ padding: 10px;
+ margin-bottom: 10px;
+ border: 1px solid #ccc;
+ border-radius: 5px;
+}
+
+form button {
+ padding: 10px 20px;
+ background-color: #ff6600;
+ color: #fff;
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+}
+
+footer {
+ background-color: #333;
+ color: #fff;
+ text-align: center;
+ padding: 10px 0;
+ position: fixed;
+ width: 100%;
+ bottom: 0;
+}
+
+#dashboard .balance, #dashboard .graph {
+ margin-bottom: 20px;
+}
+
+#dashboard #withdrawal-button {
+ padding: 10px 20px;
+ background-color: #ff6600;
+ color: #fff;
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+}
+
+#bitcoin-address p {
+ font-size: 24px;
+ font-weight: bold;
+}
